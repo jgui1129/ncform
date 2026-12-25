@@ -12,7 +12,7 @@
   "devDependencies": {
     "@ncform/ncform": "^1.7.9",
     "autoprefixer": "^6.0.2",
-    "axios": "^0.21.0",
+    "axios": "^0.36.0",
     "babel-core": "^6.26.3",
     "babel-eslint": "^6.0.4",
     "babel-plugin-transform-runtime": "^6.3.13",
